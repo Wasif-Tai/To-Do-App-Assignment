@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern To-Do App</title>
+    <link rel="stylesheet" href="styles.css" type="text/css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1 class="app-title">To-Do App Made By Wasif</h1>
+      <p class="app-subtitle">this is a simple to-do app which was given to us as an assignment</p>
+    </header>
+
+    <main class="app-container">
+      <div class="app-section-header">
+        <h2 class="section-title">
+          <i class="fas fa-tasks"></i>
+          My Tasks
+        </h2>
+      </div>
+
+      <form class="task-form">
+        <div class="input-group">
+          <input type="text" id="todo-input" placeholder="What needs to be done today?" class="task-input" aria-label="New task" />
+          <button type="submit" id="add-btn" class="add-button" aria-label="Add task">
+            <i class="fas fa-plus"></i>
+          </button>
+        </div>
+      </form>
+
+      <section class="task-list-section">
+        <ul id="todo-list" class="task-list" role="list" aria-label="Task list">
+          <!-- Tasks will be added here -->
+        </ul>
+      </section>
+
+      <footer class="app-footer">
+        <button id="delete-all-btn" class="clear-button" type="button">
+          <i class="fas fa-trash-alt"></i>
+          Delete All
+        </button>
+      </footer>
+    </main>
+
+    <!-- Javascript Link -->
+    <script src="app.js"></script>
+  </body>
+</html>
