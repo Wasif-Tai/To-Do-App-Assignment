@@ -258,7 +258,7 @@ body {
 .task-button {
   width: 32px;
   height: 32px;
-  border: none;
+  border: 1px solid var(--gray-200);
   border-radius: var(--radius-md);
   cursor: pointer;
   font-size: var(--font-size-sm);
@@ -266,7 +266,8 @@ body {
   align-items: center;
   justify-content: center;
   transition: all var(--transition-fast);
-  color: white;
+  background-color: white;
+  color: var(--gray-600);
 }
 
 .task-button:focus {
@@ -275,20 +276,24 @@ body {
 }
 
 .edit-button {
-  background-color: var(--primary-500);
+  background-color: white;
 }
 
 .edit-button:hover {
-  background-color: var(--primary-600);
+  background-color: var(--gray-50);
+  border-color: var(--primary-300);
+  color: var(--primary-600);
   transform: scale(1.05);
 }
 
 .delete-button {
-  background-color: var(--gray-400);
+  background-color: white;
 }
 
 .delete-button:hover {
-  background-color: var(--gray-500);
+  background-color: var(--gray-50);
+  border-color: var(--danger-300);
+  color: var(--danger-600);
   transform: scale(1.05);
 }
 

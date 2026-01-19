@@ -42,20 +42,20 @@ document.addEventListener("DOMContentLoaded", () => {
     const actionsDiv = document.createElement("div");
     actionsDiv.classList.add("task-actions");
 
-    const editBtn = document.createElement("button");
-    editBtn.classList.add("task-button", "edit-button");
-    editBtn.innerHTML = '<i class="fas fa-edit"></i>';
-    editBtn.setAttribute("aria-label", "Edit task");
-    editBtn.onclick = () => editTask(index);
-
     const deleteBtn = document.createElement("button");
     deleteBtn.classList.add("task-button", "delete-button");
     deleteBtn.innerHTML = '<i class="fas fa-trash"></i>';
     deleteBtn.setAttribute("aria-label", "Delete task");
     deleteBtn.onclick = () => deleteTask(index);
 
-    actionsDiv.appendChild(editBtn);
+    const editBtn = document.createElement("button");
+    editBtn.classList.add("task-button", "edit-button");
+    editBtn.innerHTML = '<i class="fas fa-edit"></i>';
+    editBtn.setAttribute("aria-label", "Edit task");
+    editBtn.onclick = () => editTask(index);
+
     actionsDiv.appendChild(deleteBtn);
+    actionsDiv.appendChild(editBtn);
 
     li.appendChild(span);
     li.appendChild(actionsDiv);
